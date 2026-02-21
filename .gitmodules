@@ -1,0 +1,6 @@
+[submodule "Mgauss-Android"]
+	path = Mgauss-Android
+	url = https://github.com/Nikhilreddy1303/Mgauss-Android
+[submodule "Mgauss-IOS"]
+	path = Mgauss-IOS
+	url = https://github.com/Nikhilreddy1303/Mgauss-IOS
